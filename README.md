@@ -1,15 +1,15 @@
-To run this project yo must do the next steps:
+# Getting Started
 
-## backend steps to start the project
+## Backend Setup
 
-cd to /engine
-install poetry: pip install poetry
-run: poetry install
-then run the migrations : alembic upgrade head
-start server: uvicorn main:app --reload --host 127.0.0.1 --port 8000
+1. Navigate to the `/engine` directory
+2. Install Poetry: `pip install poetry`
+3. Install dependencies: `poetry install`
+4. Run migrations: `alembic upgrade head`
+5. Start the server: `uvicorn main:app --reload --host 127.0.0.1 --port 8000`
 
-### front end steps to start project
+## Frontend Setup
 
-cd to /client
-run: npm install
-npm run dev
+1. Navigate to the `/client` directory
+2. Install dependencies: `npm install`
+3. Start development server: `npm run dev`
