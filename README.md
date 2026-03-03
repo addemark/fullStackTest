@@ -11,3 +11,5 @@ start server: uvicorn main:app --reload --host 127.0.0.1 --port 8000
 ### front end steps to start project
 
 cd to /client
+run: npm install
+npm run dev

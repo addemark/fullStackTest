@@ -16,3 +16,6 @@ class GetAllWeatherResponse(BaseModel):
     data: list[WeatherResponse]
     total_pages: int
     current_page: int
+
+class SSRWeatherResponse(GetAllWeatherResponse):
+    generate_time: str = Field(..., description="the time when the data was generated in ISO format")
